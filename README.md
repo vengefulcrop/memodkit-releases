@@ -6,15 +6,18 @@ This repository holds the MEModKit releases and the public documentation. The so
 
 ## Download
 
-Get the newest zip from [Releases](../../releases). The editor checks this page at start and offers each new version. You can turn the check off in the MEModKit preferences.
+Get the newest version from [Releases](../../releases/latest). The editor checks this page at start and offers each new version. You can turn the check off in the MEModKit preferences.
 
 ## Install
 
-1. Unpack the zip into the game folder. The game folder contains `Binaries` and `TdGame`.
-2. Run `Install.bat`.
-3. Start Steam, then start `Binaries\MirrorsEdge_Patched.exe editor`.
+1. Close the game and the editor.
+2. Download the newest `setup.exe` from [Releases](../../releases/latest) and run it.
+3. Choose the Mirror's Edge folder (the folder with `Binaries` and `TdGame`).
+4. Start Steam, then start `Binaries\MirrorsEdge_Patched.exe editor`.
 
-The installer makes `MirrorsEdge_Patched.exe` as a copy. It does not change `MirrorsEdge.exe`. The full steps are in [docs/INSTRUCTIONS.md](docs/INSTRUCTIONS.md).
+Setup does not change `MirrorsEdge.exe`. It makes a patched copy, and it keeps a backup of each game file that it replaces. To remove MEModKit, use **Apps and features**.
+
+Manual install: unpack the zip into the game folder and run `Install.bat`. The full steps are in [docs/INSTRUCTIONS.md](docs/INSTRUCTIONS.md).
 
 ## Requirements
 
