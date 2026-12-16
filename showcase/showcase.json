@@ -1,0 +1,85 @@
+{
+  "0.3.29": {
+    "date": "16 December 2026",
+    "shots": [
+      {
+        "title": "Update window",
+        "text": "Each new version shows its features with short clips, like this window.",
+        "file": "update_window.jpg"
+      }
+    ]
+  },
+  "0.3.28": {
+    "date": "16 December 2026",
+    "shots": [
+      {
+        "title": "Move, rotate and scale volumes",
+        "text": "Select a gameplay volume. Press G, R or S and move the mouse.\n\nX, Y or Z locks an axis. The keys also work on the corners, edges and faces of the shape (Tab).",
+        "file": "volume_grs.jpg",
+        "lead": true,
+        "note": "G, R and S on volumes",
+        "cols": 8,
+        "rows": 9,
+        "frames": 65,
+        "fps": 12
+      },
+      {
+        "title": "Start window",
+        "text": "Your recent maps and packages, when the editor starts.",
+        "file": "start.jpg"
+      },
+      {
+        "title": "Map templates",
+        "text": "Start a map from a template, or save your own.",
+        "file": "templates.jpg",
+        "note": "Map templates in the start window"
+      },
+      {
+        "title": "Overlays and Snapping menus",
+        "text": "The new look, with all options in one place.",
+        "file": "overlays.jpg"
+      }
+    ]
+  },
+  "0.3.27": {
+    "date": "15 December 2026",
+    "shots": [
+      {
+        "title": "Edit the shape of a volume",
+        "text": "Select a gameplay volume and press Tab. Keys 1, 2 and 3 select corners, edges or faces. Press Tab again to finish.\n\nThe new shape works at once, without a level build.",
+        "file": "volume_edit.jpg",
+        "lead": true,
+        "cols": 8,
+        "rows": 9,
+        "frames": 68,
+        "fps": 12
+      }
+    ]
+  },
+  "0.3.26": {
+    "date": "15 December 2026"
+  },
+  "0.3.25": {
+    "date": "15 December 2026",
+    "shots": [
+      {
+        "title": "Asset Drop",
+        "text": "Drag an asset from the Generic Browser into a viewport. It follows the surface under the cursor.",
+        "file": "asset_drop.jpg",
+        "cols": 8,
+        "rows": 9,
+        "frames": 66,
+        "fps": 12
+      },
+      {
+        "title": "Add Volume",
+        "text": "Right-click in a viewport, then choose a volume class. Drag a face to size it.",
+        "file": "add_volume.jpg",
+        "cols": 8,
+        "rows": 8,
+        "frames": 60,
+        "fps": 12
+      }
+    ]
+  }
+}
